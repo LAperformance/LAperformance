@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LA Performance</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0b0b;
+  color: #fff;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: black;
+  border-bottom: 2px solid #00ffc3;
+}
+.logo {
+  color: #00ffc3;
+  font-weight: bold;
+  font-size: 22px;
+}
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+.hero h1 {
+  font-size: 32px;
+}
+.btn {
+  background: #00ffc3;
+  padding: 12px 25px;
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+.section {
+  padding: 40px 20px;
+  text-align: center;
+}
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.card {
+  background: #1a1a1a;
+  margin: 10px;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  color: #fff;
+}
+.card img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+.brands {
+  font-size: 18px;
+  margin-top: 20px;
+  color: #00ffc3;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: black;
+  border-top: 2px solid #00ffc3;
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">LA Performance</div>
+</header>
+
+<section class="hero">
+  <h1>Kodiranje i dijagnostika vozila</h1>
+  <p>Gašenje grešaka • Start-Stop OFF • Aktivacija funkcija</p>
+  <br>
+  <a href="#kontakt" class="btn">Kontakt</a>
+  <br><br>
+  <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Auto dijagnostika" style="max-width: 100%; height: auto; border-radius: 10px;">
+</section>
+
+<section class="section">
+  <h2>Specijalizovani za VW grupaciju</h2>
+  <div class="brands">
+    Volkswagen • Audi • Škoda • Seat • Porsche • Bentley • Lamborghini
+  </div>
+</section>
+
+<section class="section">
+  <h2>Usluge</h2>
+  <div class="services">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=400&q=80" alt="Kodiranje vozila">
+      <h3>Kodiranje vozila</h3>
+      <p>Otključavanje skrivenih opcija i podešavanja.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1601758024264-3b87d9a48737?auto=format&fit=crop&w=400&q=80" alt="Gašenje grešaka">
+      <h3>Gašenje grešaka</h3>
+      <p>Uklanjanje svih dijagnostičkih problema.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=400&q=80" alt="Start-Stop OFF">
+      <h3>Start-Stop OFF</h3>
+      <p>Trajno gašenje start-stop sistema.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1590080877777-fb5a39a4eda1?auto=format&fit=crop&w=400&q=80" alt="Dijagnostika">
+      <h3>Dijagnostika</h3>
+      <p>Detaljna analiza i optimizacija vozila.</p>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" class="section">
+  <h2>Kontakt</h2>
+  <p>📍 Beograd</p>
+  <p>📞 061 291 9036 | 065 267 7707</p>
+  <p>📩 Instagram: <a href="https://www.instagram.com/la.performance" target="_blank" style="color: #00ffc3;">@la.performance</a></p>
+</section>
+
+<footer>
+  <p>© 2026 LA Performance</p>
+</footer>
+
+</body>
+</html>
